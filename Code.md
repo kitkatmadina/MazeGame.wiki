@@ -17,4 +17,5 @@ This function takes a Position class object as an argument and returns True of F
 # Overloaded Operator 
 ## istream operator >> 
 ### Description
+The >> operator is overloaded so that it can be used for the Tile class. This overloading is done in Tile.cpp and called in Maze.cpp. It is used in order to create Tile objects from the input text file.
 ### Implementation
