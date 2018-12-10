@@ -2,7 +2,9 @@
 == start_game()
 === Description
 The start_game() function takes a reference to an istream object as an argument and is called in the main. The purpose of this function is to create players and set them up in the maze. This function is declared in MazeGame.h as a member function of the class MazeGame and is defined in MazeGame.cpp. 
-### Implementation
+=== Implementation
+
+(({ 
 void MazeGame::start_game(istream & is)
 {  // implement this function
   for (int i = 0; i < maze.get_tiles().size(); i++) { // for each row in the maze
@@ -17,6 +19,7 @@ void MazeGame::start_game(istream & is)
   print_maze();
   update_loop(is);
 }
+})))
 
 == update_loop()
 === Description
