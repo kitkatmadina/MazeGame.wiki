@@ -1,4 +1,4 @@
-# About
+# Project Information
 The Maze Game was the final project for my CSCE 121 (Introduction to Programming with C++) section Fall 2018. The students were provided with skeleton files (header files, cpp files and sample maze txt files) and their tasks were to implement empty functions in order for the game to run. 
 
 ## Gameplay
